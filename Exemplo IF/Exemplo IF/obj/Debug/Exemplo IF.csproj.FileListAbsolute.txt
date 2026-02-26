@@ -1,0 +1,6 @@
+C:\Users\ds-etim-1\Desktop\aula_tpa_profluiz\Exemplo IF\Exemplo IF\bin\Debug\Exemplo IF.exe.config
+C:\Users\ds-etim-1\Desktop\aula_tpa_profluiz\Exemplo IF\Exemplo IF\bin\Debug\Exemplo IF.exe
+C:\Users\ds-etim-1\Desktop\aula_tpa_profluiz\Exemplo IF\Exemplo IF\bin\Debug\Exemplo IF.pdb
+C:\Users\ds-etim-1\Desktop\aula_tpa_profluiz\Exemplo IF\Exemplo IF\obj\Debug\Exemplo IF.csprojResolveAssemblyReference.cache
+C:\Users\ds-etim-1\Desktop\aula_tpa_profluiz\Exemplo IF\Exemplo IF\obj\Debug\Exemplo IF.exe
+C:\Users\ds-etim-1\Desktop\aula_tpa_profluiz\Exemplo IF\Exemplo IF\obj\Debug\Exemplo IF.pdb

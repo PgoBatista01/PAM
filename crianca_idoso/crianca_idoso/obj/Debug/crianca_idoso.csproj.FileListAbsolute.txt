@@ -1,0 +1,5 @@
+C:\Users\ds-etim-1\Desktop\aula_tpa_profluiz\crianca_idoso\crianca_idoso\bin\Debug\crianca_idoso.exe.config
+C:\Users\ds-etim-1\Desktop\aula_tpa_profluiz\crianca_idoso\crianca_idoso\bin\Debug\crianca_idoso.exe
+C:\Users\ds-etim-1\Desktop\aula_tpa_profluiz\crianca_idoso\crianca_idoso\bin\Debug\crianca_idoso.pdb
+C:\Users\ds-etim-1\Desktop\aula_tpa_profluiz\crianca_idoso\crianca_idoso\obj\Debug\crianca_idoso.exe
+C:\Users\ds-etim-1\Desktop\aula_tpa_profluiz\crianca_idoso\crianca_idoso\obj\Debug\crianca_idoso.pdb

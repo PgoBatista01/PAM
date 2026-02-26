@@ -1,0 +1,6 @@
+C:\Users\ds-etim-1\Desktop\aula_tpa_profluiz\Exemplo_vetor01\Exemplo_vetor01\bin\Debug\Exemplo_vetor01.exe.config
+C:\Users\ds-etim-1\Desktop\aula_tpa_profluiz\Exemplo_vetor01\Exemplo_vetor01\bin\Debug\Exemplo_vetor01.exe
+C:\Users\ds-etim-1\Desktop\aula_tpa_profluiz\Exemplo_vetor01\Exemplo_vetor01\bin\Debug\Exemplo_vetor01.pdb
+C:\Users\ds-etim-1\Desktop\aula_tpa_profluiz\Exemplo_vetor01\Exemplo_vetor01\obj\Debug\Exemplo_vetor01.csprojResolveAssemblyReference.cache
+C:\Users\ds-etim-1\Desktop\aula_tpa_profluiz\Exemplo_vetor01\Exemplo_vetor01\obj\Debug\Exemplo_vetor01.exe
+C:\Users\ds-etim-1\Desktop\aula_tpa_profluiz\Exemplo_vetor01\Exemplo_vetor01\obj\Debug\Exemplo_vetor01.pdb

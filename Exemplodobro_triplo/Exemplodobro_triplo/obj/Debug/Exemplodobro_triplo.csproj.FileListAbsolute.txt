@@ -1,0 +1,5 @@
+C:\Users\ds-etim-1\Desktop\aula_tpa_profluiz\Exemplodobro_triplo\Exemplodobro_triplo\bin\Debug\Exemplodobro_triplo.exe.config
+C:\Users\ds-etim-1\Desktop\aula_tpa_profluiz\Exemplodobro_triplo\Exemplodobro_triplo\bin\Debug\Exemplodobro_triplo.exe
+C:\Users\ds-etim-1\Desktop\aula_tpa_profluiz\Exemplodobro_triplo\Exemplodobro_triplo\bin\Debug\Exemplodobro_triplo.pdb
+C:\Users\ds-etim-1\Desktop\aula_tpa_profluiz\Exemplodobro_triplo\Exemplodobro_triplo\obj\Debug\Exemplodobro_triplo.exe
+C:\Users\ds-etim-1\Desktop\aula_tpa_profluiz\Exemplodobro_triplo\Exemplodobro_triplo\obj\Debug\Exemplodobro_triplo.pdb

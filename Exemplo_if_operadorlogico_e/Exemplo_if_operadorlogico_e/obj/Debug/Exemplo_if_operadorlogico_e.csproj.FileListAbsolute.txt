@@ -1,0 +1,6 @@
+C:\Users\ds-etim-1\Desktop\aula_tpa_profluiz\Exemplo_if_operadorlogico_e\Exemplo_if_operadorlogico_e\bin\Debug\Exemplo_if_operadorlogico_e.exe.config
+C:\Users\ds-etim-1\Desktop\aula_tpa_profluiz\Exemplo_if_operadorlogico_e\Exemplo_if_operadorlogico_e\bin\Debug\Exemplo_if_operadorlogico_e.exe
+C:\Users\ds-etim-1\Desktop\aula_tpa_profluiz\Exemplo_if_operadorlogico_e\Exemplo_if_operadorlogico_e\bin\Debug\Exemplo_if_operadorlogico_e.pdb
+C:\Users\ds-etim-1\Desktop\aula_tpa_profluiz\Exemplo_if_operadorlogico_e\Exemplo_if_operadorlogico_e\obj\Debug\Exemplo_if_operadorlogico_e.csprojResolveAssemblyReference.cache
+C:\Users\ds-etim-1\Desktop\aula_tpa_profluiz\Exemplo_if_operadorlogico_e\Exemplo_if_operadorlogico_e\obj\Debug\Exemplo_if_operadorlogico_e.exe
+C:\Users\ds-etim-1\Desktop\aula_tpa_profluiz\Exemplo_if_operadorlogico_e\Exemplo_if_operadorlogico_e\obj\Debug\Exemplo_if_operadorlogico_e.pdb

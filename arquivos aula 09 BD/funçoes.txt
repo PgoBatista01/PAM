@@ -1,0 +1,44 @@
+useEffect(()=> {
+    listarDados();
+  },[])
+
+
+  
+  
+  async function listarDados(){
+    const res = await axios.get(api + 'listar.php?busca=' + buscar);
+    setLista(res.data.result);
+    //console.log(res.data.result);    
+  }
+
+    function buscarDados(){
+      listarDados();
+    }
+
+  async function add(){
+    const obj = {nome, email, senha, id};    
+
+     const res = await axios.post(api + 'add.php', obj);
+     console.log(res.data);
+     
+      if(res.data.success === true){
+         limparCampos();        
+      }
+
+      if(res.data.success === 'Email já Cadastrado!'){
+        mensagemDuplicidade();
+        
+           
+    }
+    
+    listarDados();
+    setAbrir(false);   
+  }
+
+ 
+  function limparCampos(){
+        setNome('');
+        setEmail('');
+        setSenha('');
+        setId('0');
+  }

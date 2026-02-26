@@ -1,0 +1,6 @@
+C:\Users\ds-etim-1\Desktop\aula_tpa_profluiz\ExemploWhile\ExemploWhile\bin\Debug\ExemploWhile.exe.config
+C:\Users\ds-etim-1\Desktop\aula_tpa_profluiz\ExemploWhile\ExemploWhile\bin\Debug\ExemploWhile.exe
+C:\Users\ds-etim-1\Desktop\aula_tpa_profluiz\ExemploWhile\ExemploWhile\bin\Debug\ExemploWhile.pdb
+C:\Users\ds-etim-1\Desktop\aula_tpa_profluiz\ExemploWhile\ExemploWhile\obj\Debug\ExemploWhile.csprojResolveAssemblyReference.cache
+C:\Users\ds-etim-1\Desktop\aula_tpa_profluiz\ExemploWhile\ExemploWhile\obj\Debug\ExemploWhile.exe
+C:\Users\ds-etim-1\Desktop\aula_tpa_profluiz\ExemploWhile\ExemploWhile\obj\Debug\ExemploWhile.pdb

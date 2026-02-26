@@ -1,0 +1,5 @@
+C:\Users\ds-etim-1\Desktop\aula_tpa_profluiz\Exemplo_For 2\Exemplo_For 2\bin\Debug\Exemplo_For 2.exe.config
+C:\Users\ds-etim-1\Desktop\aula_tpa_profluiz\Exemplo_For 2\Exemplo_For 2\bin\Debug\Exemplo_For 2.exe
+C:\Users\ds-etim-1\Desktop\aula_tpa_profluiz\Exemplo_For 2\Exemplo_For 2\bin\Debug\Exemplo_For 2.pdb
+C:\Users\ds-etim-1\Desktop\aula_tpa_profluiz\Exemplo_For 2\Exemplo_For 2\obj\Debug\Exemplo_For 2.exe
+C:\Users\ds-etim-1\Desktop\aula_tpa_profluiz\Exemplo_For 2\Exemplo_For 2\obj\Debug\Exemplo_For 2.pdb

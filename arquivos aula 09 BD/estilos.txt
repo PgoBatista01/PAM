@@ -1,0 +1,68 @@
+const estilos = StyleSheet.create({
+  modal:{
+    flex: 1,
+    backgroundColor:'#b2b2b2'    
+  },
+
+  textoModal:{    
+    color: '#FFF',    
+    marginLeft: 15,
+    fontSize:25,      
+  },
+
+  modalHeader:{    
+   marginLeft:10,
+   marginTop:20,
+   alignItems:'center',
+   flexDirection:'row',
+   marginBottom:30,    
+  },
+
+  input:{
+    backgroundColor: '#FFF',
+    borderRadius: 5,
+    margin: 8,
+    padding: 8,
+    color: '#000',
+    fontSize:13
+  },
+  botaoModal:{
+    backgroundColor: '#00335c',
+    borderRadius: 5,
+    margin: 5,
+    padding: 12,
+    color: '#FFF',
+    alignItems:'center',
+    justifyContent:'center',    
+  },
+  textoBotaoModal:{
+    fontSize:16,
+    color:'#FFF',
+  },
+  navbar:{
+    backgroundColor: '#00335c',
+    padding: 12,
+    color: '#FFF',
+    flexDirection:'row',
+    marginTop: 35,
+  },
+  textonavbar:{
+    fontSize:20,
+    color:'#FFF',
+    marginTop: 4,
+    marginBottom: 2,
+  },
+  botao:{
+    position: 'absolute', 
+    right: 13,
+    marginTop: 11,
+  },
+  grid:{
+    marginTop: 8,    
+  },
+  griditem:{
+    padding: 11,
+    borderBottomColor: "#dbdbdb",
+    borderBottomWidth: StyleSheet.hairlineWidth
+  },
+});
